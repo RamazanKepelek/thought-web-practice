@@ -1,0 +1,102 @@
+<!DOCTYPE html> <!--Bir HTML etiketi değil belge türü bildirimi-->
+
+<html lang="tr"> <!--Sayfanın dilini Türkçe olarak belirtir.-->
+
+    <!-- Sayfanın metadata ve kaynak ayarlarının bulunduğu bölüm -->
+    <head>
+        <meta charset="UTF-8">
+        <!--Viewport → Sayfanın mobil cihaz ekranına uyumlu görüntülenmesini sağlar.-->
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>THOUGHT</title> <!--sayfanın tarayıcı sekmesindeki başlığını belirler.-->
+        <link rel="stylesheet" href="style.css">
+
+
+    </head>
+
+    <!--<body>
+      ├── <nav>       → navigasyon
+      ├── <section>   → hero
+      ├── <section>   → hakkımda
+      ├── <section>   → yetenekler 
+      ├── <section>   → projeler
+      └── <footer>    → alt bölüm-->
+
+        
+
+
+
+
+
+
+     <body>
+        <nav> <!--Bir Sementik HTML Etiketi-->
+            <div class="container">
+                <a class="brand" href="index.html"> <!-- index.html sayfasına bağlantı verir-->
+                    THOUGHT
+                </a>
+                <button class="menu-toggle">
+                    ☰
+                </button>
+
+                <ul>
+                    <li><a  href="index.html">HOME</a></li>
+                    <li><a  href="index.html">DISCUSSIONS</a></li>
+                    <li><a  href="index.html">CATEGORIES</a></li>
+                    <li><a  href="index.html">PROFILE</a></li>
+                    
+                </ul>
+            </div>
+
+
+
+
+        </nav>
+        <section class="hero-section">
+            
+            <div class="hero-container">
+            <h1>Share your thoughts. Start a conversation.</h1> <!--Düşüncelerinizi paylaşın. Bir sohbet başlatın.-->
+            <p>A simple place to share ideas, discover different perspectives, and start meaningful discussions.</p> <!--Fikirleri paylaşmak, farklı bakış açılarını keşfetmek ve anlamlı tartışmalar başlatmak için basit bir yer.-->
+            <a href="DISCUSSIONS">Explore Discussions</a>
+            
+            </div>
+        </section>
+        <section>
+            <div class="features-container">
+                <div>
+                <h2>Share your thoughts</h2>
+                <p>Express your ideas and share what is on your mind with the community.</p>
+                </div>
+                <div>
+                <h2>Join discussions</h2>
+                <p>Take part in conversations and exchange ideas with people who see things differently.</p>
+                </div>
+                <div>
+                <h2>Discover perspectives</h2>
+                <p>Explore different opinions and discover new ways of looking at the world.</p>
+                </div>
+            </div>
+        </section>
+        <section>
+            <div class="discussions-container">
+                
+            <h2>Recent Discussions</h2>
+            <div class="discussion-card ">
+            <a href="">What makes a good idea?</a>
+            <p>A discussion about what makes an idea valuable, useful, or worth exploring.</p>
+            </div>
+            <div class="discussion-card ">
+            <a href="">Is privacy possible on the modern web?</a>
+            <p>A discussion about privacy, tracking, and how much control users really have over their data.</p>
+            </div>
+            <div class="discussion-card ">
+            <a href="">What are you learning right now?</a>
+            <p>Share what you are learning, what challenges you are facing, and what you want to improve.</p>
+            </div>
+            </div>
+        </section>
+        <footer>© 2026 Thought. Built for open conversations.</footer>
+        
+        <script src="script.js"></script>
+
+    </body>
+</html>
