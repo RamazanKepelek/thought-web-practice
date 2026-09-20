@@ -24,4 +24,10 @@ Bu proje, daha önce çalışılan web geliştirme temellerini uygulama üzerind
 - Hover / Transition Effects
 - Footer
 
+## Project Preview
 
+### Ana Sayfa
+![Ana Sayfa](AnaSayfa.png)
+
+### Ana Sayfa - Bölüm 2
+![Ana Sayfa 2](AnaSayfa2.png)
